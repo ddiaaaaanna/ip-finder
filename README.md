@@ -14,8 +14,3 @@ React app that shows your IP address, approximate location and displays it on a 
 - JavaScript
 - Vite
 - Mapbox API
-
-## How to run
-
-npm install  
-npm run dev
