@@ -14,16 +14,11 @@ function Home() {
   const { data, isLoading } = useFetch(API_URL);
 
   useEffect(() => {
-    console.log(data);
-  }, [data]);
-
-  useEffect(() => {
     if (data) {
       const { ip, city, org, country_name, latitude, longitude } = data;
       setCoordinates({ latitude, longitude });
       setIpDetails({ ip, city, org, country_name });
     }
-    console.log("Data value is changed");
     console.log(data);
   }, [data]);
 
@@ -43,7 +38,7 @@ function Home() {
           <div className="page-data">
             <div className="ip-data">
               <LabelWithTitle
-                title="What is my IP adress?"
+                title="What is my IP address?"
                 body={ipDetails?.ip}
               />
               <LabelWithTitle
