@@ -30,7 +30,7 @@ function Home() {
   return (
     <>
       <div className="page-container">
-        <h1>ip address finder</h1>
+        <h1>IP address finder</h1>
 
         {isLoading && (
           <>
@@ -43,7 +43,7 @@ function Home() {
           <div className="page-data">
             <div className="ip-data">
               <LabelWithTitle
-                title="What is my ip adress?"
+                title="What is my IP adress?"
                 body={ipDetails?.ip}
               />
               <LabelWithTitle
